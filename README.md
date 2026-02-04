@@ -2,6 +2,13 @@
 
 A machine learning system built to predict daily streaming volume for high-velocity music tracks using an XGBoost model. While I demonstrated this system on Ed Sheeran's "Shape of You," the underlying pipeline is designed as a scalable engine for the wider music industry.
 
+## Data Setup
+The historical streaming data for this project is sourced from the Spotify Daily Charts (2017-2021). Due to the high volume of daily records, the raw CSV files are not hosted in this repository.
+To reproduce these results:
+1. Download the dataset from [Kaggle: Spotify Charts](https://www.kaggle.com/datasets/dhruvildave/spotify-charts).
+2. Filter the global or regional data for your target artist (e.g., Ed Sheeran) and save the output as `ed_sheeran_charts.csv`.
+3. Place the file in the `data/raw/` directory of this project.
+
 ## Value
 Streaming numbers in the music industry can be viewed as volatile and unpredictable. The purspose of this project was to prove that they are highly modeled. 
 I designed this system to serve as a decision support tool for three key use cases:
@@ -10,7 +17,7 @@ I designed this system to serve as a decision support tool for three key use cas
 2.  **Inventory Planning:** Forecasts help distributors plan merchandise stock based on digital consumption trends.
 3.  **Anomaly Detection:** The model acts as an early warning system. If actual streams deviate significantly from the forecast (e.g., a sudden 50% drop), it flags potential data feed issues or platform outages.
 
-## Scalability: The "Franchise" Concept
+## Scalability:
 "How is a model trained on an Ed Sheeran song useful for other artists?"
 
 I built this project to serve as a bluprint. 
